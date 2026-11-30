@@ -629,7 +629,7 @@ html.opening-on:not(.opening-landing) body > *:not(.opening) { visibility: hidde
 }
 
 /* ---------- related work ---------- */
-.related-work__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.related-work__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .related-work__card { display: flex; flex-direction: column; min-width: 0; padding: 26px; border: 1px solid var(--line); border-radius: 14px; background: var(--ink-700); }
 .related-work__card .eyebrow { margin-bottom: 12px; }
 .related-work__card h3 { margin: 0; font: 700 24px/1.25 var(--display); text-wrap: balance; }
